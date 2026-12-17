@@ -101,3 +101,5 @@ Make sure `data/Banking.csv` is accessible from the notebook's working directory
 ## 📄 License
 
 No license specified. Add a `LICENSE` file if you intend to make usage terms explicit.
+
+## Author - Pratik Thombre
